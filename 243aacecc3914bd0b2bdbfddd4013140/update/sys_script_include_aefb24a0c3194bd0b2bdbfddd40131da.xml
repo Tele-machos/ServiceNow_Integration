@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>false</active>
+        <api_name>x_199569_serviceno.GitHubTest</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Test the GitHub integration</description>
+        <mobile_callable>false</mobile_callable>
+        <name>GitHubTest</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var GitHubTest = Class.create();
+GitHubTest.prototype = {
+    initialize: function() {
+    },
+//Test github
+    type: 'GitHubTest'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-02 09:00:59</sys_created_on>
+        <sys_id>aefb24a0c3194bd0b2bdbfddd40131da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GitHubTest</sys_name>
+        <sys_package display_value="ServiceNow_Integration_Test" source="x_199569_serviceno">243aacecc3914bd0b2bdbfddd4013140</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="ServiceNow_Integration_Test">243aacecc3914bd0b2bdbfddd4013140</sys_scope>
+        <sys_update_name>sys_script_include_aefb24a0c3194bd0b2bdbfddd40131da</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-02 09:00:59</sys_updated_on>
+    </sys_script_include>
+</record_update>
